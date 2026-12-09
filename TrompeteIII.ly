@@ -28,6 +28,16 @@ b'8. fis16 d! b dis fis b fis b dis
 }
 }
 
+\score { 
+\relative { 
+\time 3/4
+  \set Score.rehearsalMarkFormatter = #format-mark-box-numbers
+\mark 194
+	b'8. fis16 dis b dis fis b fis b dis
+	\repeat unfold 2 { cis8( b16) dis } cis8( b)
+
+}
+
 \layout { 
 \context {
 \Score
