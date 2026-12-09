@@ -23,7 +23,7 @@
 
 \mark #192
 b'8. fis16 d! b dis fis b fis b dis
-	\repeat unfold 2 { cis8( b16) dis } cis8( b)
+	\repeat unfold 3 { cis8( b) } 
 
 }
 }
