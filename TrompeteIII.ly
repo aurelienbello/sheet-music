@@ -38,11 +38,18 @@ b'8. fis16 d! b dis fis b fis b dis
 
 }
 
-\layout { 
-\context {
-\Score
-  \set rehearsalMarkFormatter = #format-mark-box-numbers
-}
+
+\score {
+\set Score.skipBars = ##t
+  \set Score.rehearsalMarkFormatter = #format-mark-box-numbers
+\mark #190
+\time 3/4
+R2.*10
+b8. gis16 e b e gis b gis b e
+\repeat unfold 2 { cis8( b16) e } cis8( b)
+
+
+
 }
 
 
