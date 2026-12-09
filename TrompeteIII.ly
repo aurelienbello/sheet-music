@@ -22,7 +22,7 @@
   \set Score.rehearsalMarkFormatter = #format-mark-box-numbers
 
 \mark #192
-b'8. fis16 d! b dis fis b fis b dis
+b'8. fis16 d! b dis fis b fis b d!
 	\repeat unfold 3 { cis8( b) } 
 
 }
@@ -37,18 +37,20 @@ b'8. fis16 d! b dis fis b fis b dis
 	\repeat unfold 2 { cis8( b16) dis } cis8( b)
 
 }
+}
 
 
 \score {
+\relative { 
 \set Score.skipBars = ##t
   \set Score.rehearsalMarkFormatter = #format-mark-box-numbers
-\mark #190
+\mark #196
 \time 3/4
 R2.*10
-b8. gis16 e b e gis b gis b e
+b'8. gis16 e b e gis b gis b e
 \repeat unfold 2 { cis8( b16) e } cis8( b)
 
-
+}
 
 }
 
