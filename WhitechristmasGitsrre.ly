@@ -1,8 +1,8 @@
 \version "2.26.0"
 
 \header {
-  title = "Untitled"
-  composer = "Composer"
+  title = "White Christmas"
+  composer = "John Irving"
 }
 
 \score {
