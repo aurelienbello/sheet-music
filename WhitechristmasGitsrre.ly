@@ -7,7 +7,7 @@
 
 \score {
   \transpose f bes \relative c' {
-    
+    \key es \major
 	<>\mp
 	\*2 { \*4 { <f g bes>4 } }
 	\*4 { <es as bes> }
@@ -54,7 +54,7 @@
 
 
 	%2a
-
+\key e \major
 
 	\*4 { <fis gis b>4 }
 	<fis a cis> <e gis b> <dis fisis ais> <e gis b>
@@ -98,10 +98,11 @@
   \time 5/4
 	\*2 { <e, a cis> } \*2 { <a b> } r4
   \time 4/4
-	r4 <cis e fis gis b>2 4 ~
+	r4 <cis, e fis gis b>2 4 ~
 	4 <d e g bes c>2 4 ~
 	4  <cis e fis gis b>2 4
 	r4 <fis gis b e>2.\fermata
+	\bar "|."
   }
 
   \layout {}
